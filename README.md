@@ -1,4 +1,12 @@
-# 无线麦【Win版】
+# WebCoding Voice Remote — 无线麦语音遥控器
+
+Turns a Bluetooth voice remote (Xiaomi Remote 2 Pro, Google Chromecast remote) into Windows shortcuts and voice input: single/double/long-press key mapping, long-distance app control, text input and Quicker actions. Fork maintained for personal WebCoding workflow.
+
+**Tech stack:** Windows desktop app, Bluetooth HID/audio
+
+**Quick start:** See download and setup sections below. Licensed under GPL-3.0 (see LICENSE.md).
+
+---
 
 无线麦把蓝牙语音遥控器的按键和麦克风变成 Windows 快捷操作与语音输入工具，可远距离控制应用、输入文字和触发 Quicker 动作。
 
@@ -144,3 +152,7 @@ Windows 客户端的运行、构建和技术说明见 [开发者文档](apps/win
 ## 开源与安全
 
 代码按 [GPL-3.0-only](LICENSE.md) 发布；第三方组件和素材按各自的许可与授权使用，见 [第三方说明](THIRD_PARTY_LICENSES/README.md) 和 [素材授权](ASSET_LICENSES.md)。普通问题与建议见 [参与说明](CONTRIBUTING.md)，安全漏洞请通过 [私密报告入口](SECURITY.md) 提交。
+
+## License
+
+GPL-3.0 — see [LICENSE.md](LICENSE.md).
